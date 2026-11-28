@@ -8,3 +8,4 @@ test blah blah
 hello
 <h1>{{ page.food }}</h1>
 <p>paragraph</p>
+<a href"http://www.google.com">Google</a>
